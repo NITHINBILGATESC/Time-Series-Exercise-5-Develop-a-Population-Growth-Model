@@ -1,8 +1,8 @@
 # Time Series Exercise 5: Develop a Population Growth Model
 
-## Name: Aravindan T
+## Name: Nithin Bilgates C
 
-## Roll No: 2305001003
+## Roll No: 2305001022
 
 ## Department: CSE
 
